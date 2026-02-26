@@ -1,4 +1,7 @@
 # 🖋️ Ink Ecosystem Resource Hub (Nigeria)
+> 🔗 **Live Documentation:** [https://goodie5049.github.io/ink-nigeria-hub/](https://goodie5049.github.io/ink-nigeria-hub/)
+
+---
 
 > **Genesis Builder Identity:** Early OG & Apprentice Developer  
 > **Status:** Mainnet Live | **Focus:** DeFi Accessibility & Developer Onboarding
